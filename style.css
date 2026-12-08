@@ -1,0 +1,35 @@
+* {
+    font-family: "Kanit", sans-serif;
+    font-weight: 1200;
+    
+}
+
+ิbody {
+font-family: IBM plex Sans Thai;
+
+
+}
+
+.box-1{
+    border: solid rgb(57, 16, 82)5px;
+    border-radius: 20px;
+    text-align: center;
+background: #3F5EFB;
+background: linear-gradient(178deg, rgba(63, 94, 251, 1) 0%, rgba(120, 87, 208, 1) 30%, rgba(130, 86, 200, 1) 35%, rgba(141, 85, 192, 1) 41%, rgba(252, 70, 107, 1) 100%);
+color:#291130}
+    
+
+.box-4{ 
+ text-align: center;
+ color: aliceblue;
+}
+
+
+.container{
+text-align: center;
+justify-content: center;
+align-items: center;
+}
+.box-6{
+color:oklch(93.573% 0.02779 322.012)
+}
